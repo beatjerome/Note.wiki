@@ -1,0 +1,2 @@
+1.cin输入和cout输出可能会带来超时,最好还是使用纯C的scanf和printf.
+不能再同意程序当中使用cout和printf
