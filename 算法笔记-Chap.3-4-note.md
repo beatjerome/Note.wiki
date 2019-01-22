@@ -28,4 +28,11 @@ for(int i=2;i<=n;i++){
 }
 ```
 
+3.在做题的时候只需要使用C中的qsort函数或者C++的sort排序就行了.  
+
+4.sort()的使用  
+首先，使用sort函数进行排序，必须要加上#include<algorithm>以及using namespace std;  
+**sort(首元素地址，尾元素地址的下一个地址，比较函数(非必需)) **  
+如果不要比较函数，默认就是对元素区间递增排序.  
+
 
